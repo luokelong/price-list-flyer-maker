@@ -1,5 +1,8 @@
 # Price List Flyer Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize studio info, service sections, prices & styles
 
 Design and print a polished, boutique-style service menu in minutes right from your browser—no graphic design software needed. **Price List Flyer Maker** lets salons, studios, spas, and small shops personalize their business name, organize up to three service categories with prices and optional durations or notes, preview four curated print themes in real time, and export a 100% vector PDF built for crisp counter displays and framed reception signage.
