@@ -1,0 +1,8 @@
+{
+  "name": "Price List Flyer Maker",
+  "description": "Customize studio info, service sections, prices & styles to create 100% vector printable price list flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
